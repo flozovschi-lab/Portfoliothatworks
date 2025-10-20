@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Filip — Web Designer & Fast Sites</title>
+  <meta name="description" content="I build modern, fast websites for businesses in hours. Get a high‑converting site with payments, booking, and SEO.">
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <span>Filip — Websites Fast</span>
+        </div>
+        <div class="navlinks">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="btn ghost" style="padding:8px 12px">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="pill kicker">Websites in hours — not weeks</span>
+      <h1>Dark. Modern. Fast. <br> I build high‑converting business sites <span style="background:linear-gradient(90deg,#7c3aed,#22d3ee); -webkit-background-clip:text; background-clip:text; color:transparent">super fast</span>.</h1>
+      <p class="lead">Get a premium website with payments, booking, and SEO. Built quickly, mobile‑ready, and optimized to bring you customers.</p>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:8px">
+        <a href="contact.html" class="btn">Start a Project</a>
+        <a href="services.html" class="btn secondary">See Services</a>
+      </div>
+      <div style="display:flex; gap:18px; margin-top:20px; color:var(--muted); font-size:.95rem">
+        <span>✔ Mobile‑first</span>
+        <span>✔ SEO‑ready</span>
+        <span>✔ Payment buttons</span>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Quick facts">
+      <div><span class="badge">What you get</span></div>
+      <div>• Custom design in your brand style</div>
+      <div>• Hosting & domain setup help</div>
+      <div>• <strong>Payment button</strong> integration (Stripe, PayPal, 2Checkout, Fondy, Bank)</div>
+      <div>• Launch in 24–72h (scope‑dependent)</div>
+      <div style="margin-top:6px">
+        <a href="services.html#pricing" class="btn" style="width:100%">See Packages</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="work">
+  <div class="container">
+    <h2 class="section-title">Recent Work & Demo Layouts</h2>
+    <p class="section-sub">Example layouts I can adapt to any niche.</p>
+    <div class="work-grid">
+      <a class="work" href="#" aria-label="Barbershop demo">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200&auto=format&fit=crop" alt="Barbershop demo screenshot placeholder">
+        <div class="meta">
+          <div style="display:flex; justify-content:space-between; align-items:center">
+            <strong>Barbershop</strong>
+            <span class="tag">Landing</span>
+          </div>
+        </div>
+      </a>
+      <a class="work" href="#" aria-label="Gym demo">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop" alt="Gym demo screenshot placeholder">
+        <div class="meta">
+          <div style="display:flex; justify-content:space-between; align-items:center">
+            <strong>Personal Trainer</strong>
+            <span class="tag">Multi‑page</span>
+          </div>
+        </div>
+      </a>
+      <a class="work" href="#" aria-label="Restaurant demo">
+        <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1200&auto=format&fit=crop" alt="Restaurant demo screenshot placeholder">
+        <div class="meta">
+          <div style="display:flex; justify-content:space-between; align-items:center">
+            <strong>Restaurant</strong>
+            <span class="tag">Menu + Book</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="card" style="display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap">
+      <div>
+        <h3 style="margin:0 0 6px">Payment Button Demo</h3>
+        <p class="muted" style="margin:0">When a client gives you a checkout URL (Stripe, PayPal, 2Checkout, Fondy, bank), paste it in the <code>href</code> below.</p>
+      </div>
+      <a class="btn" href="https://example-payment-gateway.com/checkout/demo123" target="_blank" rel="noopener">Pay Now →</a>
+    </div>
+  </div>
+</section>
+
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap">
+      <div>© <span id="y"></span> Filip — Web Designer</div>
+      <div style="display:flex; gap:12px; align-items:center">
+        <a class="tag" href="#">Instagram</a>
+        <a class="tag" href="#">TikTok</a>
+        <a class="tag" href="#">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>
